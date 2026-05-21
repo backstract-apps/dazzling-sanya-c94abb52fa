@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dazzling-sanya-c94abb52fa-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: dazzling-sanya-c94abb52fa
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
